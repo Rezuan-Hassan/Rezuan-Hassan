@@ -5,7 +5,7 @@
 
 - 🔭 I’m currently working on **Software development**
 
-- 🌱 I’m currently learning **Java,Java Script,Python,AI ML**
+- 🌱 I’m currently learning **Java,Java Script,Python,AI ML,Software development**
 
 - 👯 I’m looking to collaborate on **Software development**
 
