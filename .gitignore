@@ -1,0 +1,10 @@
+node_modules/
+profile/data/
+matarial/
+material/
+materials/
+preview.html
+preview*.html
+profile/preview*
+profile/traced-face*.svg
+.DS_Store

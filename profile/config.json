@@ -1,0 +1,191 @@
+{
+  "username": "Rezuan-Hassan",
+  "headerName": "Rezuan",
+  "role": "CSE Student & Software Developer",
+  "location": "Dhaka, Bangladesh",
+  "portrait": "portrait.jpg",
+  "about": [
+    {
+      "date": "NOW",
+      "text": "Working on software development"
+    },
+    {
+      "date": "LEARNING",
+      "text": "Java, JavaScript, Python, AI/ML, and software development"
+    },
+    {
+      "date": "COLLAB",
+      "text": "Looking to collaborate on software development"
+    },
+    {
+      "date": "STUDY",
+      "text": "Computer Science and Engineering (CSE) student"
+    }
+  ],
+  "stack": [
+    {
+      "name": "C",
+      "icon": "c"
+    },
+    {
+      "name": "C++",
+      "icon": "cplusplus"
+    },
+    {
+      "name": "Java",
+      "icon": "java"
+    },
+    {
+      "name": "Python",
+      "icon": "python"
+    },
+    {
+      "name": "JavaScript",
+      "icon": "javascript"
+    },
+    {
+      "name": "Kotlin",
+      "icon": "kotlin"
+    },
+    {
+      "name": "Flutter",
+      "icon": "flutter"
+    },
+    {
+      "name": "Android",
+      "icon": "android"
+    },
+    {
+      "name": "HTML5",
+      "icon": "html5"
+    },
+    {
+      "name": "CSS3",
+      "icon": "css"
+    },
+    {
+      "name": "React",
+      "icon": "react"
+    },
+    {
+      "name": "Node.js",
+      "icon": "nodedotjs"
+    },
+    {
+      "name": "PostgreSQL",
+      "icon": "postgresql"
+    },
+    {
+      "name": "MySQL",
+      "icon": "mysql"
+    },
+    {
+      "name": "Git",
+      "icon": "git"
+    },
+    {
+      "name": "Linux",
+      "icon": "linux"
+    }
+  ],
+  "projects": [
+    {
+      "name": "ChorPolice",
+      "url": "https://github.com/Rezuan-Hassan/ChorPolice",
+      "description": "A real-time 4-player Chor Police card game for Android with room codes and server-side scoring.",
+      "language": "Dart (Flutter)"
+    },
+    {
+      "name": "Dokan-Helper",
+      "url": "https://github.com/Rezuan-Hassan/Dokan-Helper",
+      "description": "An AI-powered shop management web app for Bangladeshi retailers with voice bookkeeping, receipt scanning and inventory tracking.",
+      "language": "JavaScript (React)"
+    },
+    {
+      "name": "DeskCalculator",
+      "url": "https://github.com/Rezuan-Hassan/DeskCalculator",
+      "description": "A minimal Android calculator with scientific math, CGPA tracking and AI camera problem solving.",
+      "language": "Dart (Flutter)"
+    },
+    {
+      "name": "Rimon-Pdf",
+      "url": "https://github.com/Rezuan-Hassan/Rimon-Pdf",
+      "description": "An offline Android PDF toolkit that processes files on your device.",
+      "language": "Kotlin"
+    }
+  ],
+  "links": [
+    {
+      "label": "Instagram",
+      "handle": "@rezuanhassan.rhr",
+      "url": "https://www.instagram.com/rezuanhassan.rhr/",
+      "icon": "instagram"
+    },
+    {
+      "label": "GitHub",
+      "handle": "@Rezuan-Hassan",
+      "url": "https://github.com/Rezuan-Hassan",
+      "icon": "github"
+    },
+    {
+      "label": "LinkedIn",
+      "handle": "rezuan-hassan",
+      "url": "https://www.linkedin.com/in/rezuan-hassan-b32b4836a/",
+      "icon": "linkedin"
+    },
+    {
+      "label": "Email",
+      "handle": "rimonhasan116@gmail.com",
+      "url": "mailto:rimonhasan116@gmail.com",
+      "icon": "email"
+    }
+  ],
+  "footer": "Thanks for stopping by",
+  "colors": {
+    "dark": {
+      "card": "#050A12",
+      "edge": "#12232F",
+      "tube": "#5BD8FF",
+      "soft": "#A8E9FF",
+      "core": "#EAFBFF",
+      "text": "#E8F6FC",
+      "secondary": "#8399A8",
+      "faint": "#152733"
+    },
+    "light": {
+      "card": "#F7FCFF",
+      "edge": "#D5E9F4",
+      "tube": "#0077A8",
+      "soft": "#2E9BC8",
+      "core": null,
+      "text": "#0B1B24",
+      "secondary": "#526B7A",
+      "faint": "#DCEEF7"
+    }
+  },
+  "tracing": {
+    "targetWidth": 360,
+    "crop": null,
+    "outline": {
+      "bgMinBrightness": 0.88,
+      "bgMaxSaturation": 0.14,
+      "minPoints": 25,
+      "epsilon": 1.1,
+      "smoothIterations": 2
+    },
+    "features": {
+      "threshold": 0.36,
+      "blurSigma": 1.1,
+      "minPoints": 6,
+      "epsilon": 0.9,
+      "smoothIterations": 2
+    },
+    "lips": {
+      "threshold": 0.36,
+      "blurSigma": 0.8,
+      "minPoints": 8,
+      "epsilon": 0.7,
+      "smoothIterations": 2
+    }
+  }
+}
